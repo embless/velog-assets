@@ -2,7 +2,7 @@
 
 Specs, tickets and their attachments for this repo do not live in this repo. They live as markdown files in the
 Obsidian vault on MINI-PC: `/home/ideacode/vault/작업기록/velog-assets/` (Obsidian 「06 작업기록」, synced to Mac). Work records are not source of truth,
-so they stay out of the codebase. This repo keeps only source of truth: code, tests, `GLOSSARY.md`, `docs/adr/`, `HUMAN.md`.
+so they stay out of the codebase. This repo keeps only source of truth: code, tests, `GLOSSARY.md` (once it exists), `docs/adr/`, `HUMAN.md`.
 
 ## Conventions
 
@@ -10,7 +10,7 @@ so they stay out of the codebase. This repo keeps only source of truth: code, te
 - The spec is `/home/ideacode/vault/작업기록/velog-assets/<hub>-<short-english-name>/spec.md`
 - Implementation issues are one file per ticket at `/home/ideacode/vault/작업기록/velog-assets/<hub>-<short-english-name>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first), never a single combined tickets file
 - Attachments (screenshots, logs, review notes, raw evidence) go in the same folder
-- Triage state is recorded as a `Status:` line near the top of each issue file (see `triage-labels.md` for the role strings)
+- Triage state is recorded as a `Status:` line near the top of each issue file
 - Comments and conversation history append to the bottom of the file under a `## Comments` heading
 
 ## When a skill says "publish to the issue tracker" (or says to write under `.scratch/<feature-slug>/`)
